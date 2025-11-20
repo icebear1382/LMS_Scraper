@@ -83,7 +83,7 @@ print("DEBUG loaded USERS_DB:", USERS_DB)
 
 # Basic Settings
 
-BOT_TOKEN = "8562135366:AAE6yFLj6CLMzL9JDD0CbvExWb2r6rzqVbU"
+BOT_TOKEN = "Replace Your Token Here"
 
 LMS_BASE = "https://lms.ui.ac.ir"
 LMS_LOGIN_URL = f"{LMS_BASE}/login"
